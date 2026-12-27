@@ -32,7 +32,7 @@ Em qualquer programa que aceite MCP remoto (Streamable HTTP): `https://pautapron
 |---|---|---|
 | Manchetes por assunto e o que mais saiu | Sim | Sim |
 | Guia e manual | Sim | Sim |
-| Caso inteiro, dossiê, clipping com tom, falas, contagem, Diário Oficial, mapa do caso | | 3 perguntas grátis, sem cartão; depois, assinatura |
+| Caso inteiro, dossiê, clipping com tom, falas, contagem, Diário Oficial, mapa do caso | | 5 perguntas grátis, sem cartão; depois, R$ 97,90 por 3 meses ou R$ 49,90 por mês |
 
 Só leitura: o conector não altera nada na sua conta.
 
@@ -49,7 +49,7 @@ TV, rádio, impresso, rede social, futebol e o que saiu antes de 13/03/2026. A P
 - [Notícias do Brasil no Claude: três jeitos de ligar](https://pautapronta.com/guias/noticias-do-brasil-no-claude)
 - [Claude para jornalistas](https://pautapronta.com/guias/claude-para-jornalistas)
 - [Clipping de notícias com IA, com modelo de relatório](https://pautapronta.com/guias/clipping-de-noticias-com-ia)
-- [Manual](https://claude.pautapronta.com/docs) · [Termos](https://pautapronta.com/lista/termos-de-uso) · [Privacidade](https://pautapronta.com/lista/politica-de-privacidade) · contato@pautapronta.com
+- [Manual](https://pautapronta.com/docs) · [Termos](https://pautapronta.com/lista/termos-de-uso) · [Privacidade](https://pautapronta.com/lista/politica-de-privacidade) · contato@pautapronta.com
 
 ## English
 
@@ -60,7 +60,7 @@ TV, rádio, impresso, rede social, futebol e o que saiu antes de 13/03/2026. A P
 - Plain HTTP, no key: `https://pautapronta.com/ia.md?q=Petrobras`
 - Official MCP Registry name: `com.pautapronta/noticias-do-brasil`
 
-Headlines and the guide work without an account. Full cases, dossiers, press clipping with tone, literal quotes and the Official Gazette ask for a Pauta account (3 free questions, no card). Content is in Portuguese. It does not cover TV, radio, print, social media or soccer, and it does not say what is true: it shows who published what, and when. Full guide: [Brazil news API and MCP server](https://pautapronta.com/guias/brazil-news-api-mcp-server).
+Headlines and the guide work without an account. Full cases, dossiers, press clipping with tone, literal quotes and the Official Gazette ask for a Pauta account (5 free questions, no card). Content is in Portuguese. It does not cover TV, radio, print, social media or soccer, and it does not say what is true: it shows who published what, and when. Full guide: [Brazil news API and MCP server](https://pautapronta.com/guias/brazil-news-api-mcp-server).
 
 ---
 
