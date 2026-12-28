@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.pautapronta/noticias-do-brasil",
   "title": "Pauta Pronta: Notícias do Brasil (Brazil News)",
-  "description": "Notícias do Brasil: 100+ veículos, clipping, falas e tom, com link. Brazil news & media monitoring.",
-  "version": "1.1.0",
+  "description": "Inteligência editorial do Brasil: lê, cruza e compara 100+ veículos. Brazil news, cross-checked.",
+  "version": "1.1.1",
   "websiteUrl": "https://pautapronta.com/",
   "remotes": [
     {
