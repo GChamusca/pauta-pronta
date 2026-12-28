@@ -1,6 +1,6 @@
-# Pauta Pronta: inteligência editorial no Claude
+# Pauta Pronta: inteligência editorial e notícias do Brasil no Claude
 
-[Pauta Pronta](https://pautapronta.com/) é uma redação trabalhando dentro do seu Claude. Ela lê e analisa o que mais de 100 veículos do Brasil publicam, cruza as matérias entre si e com documentos públicos, recupera o histórico de pessoas, empresas e casos, compara como cada veículo contou e mostra o que não bate, com a fonte de cada informação.
+[Pauta Pronta](https://pautapronta.com/) é um conector do Claude: uma redação trabalhando dentro dele. Ela lê e analisa as notícias de mais de 100 veículos do Brasil, cruza as matérias entre si e com documentos públicos, recupera o histórico de pessoas, empresas e casos, compara como cada veículo contou e mostra o que não bate, com a fonte de cada informação.
 
 Com ela você faz pauta, reportagem, roteiro, relatório, dossiê, newsletter e clipping. Ela mostra quem publicou, quando e com que palavras. Não diz o que é verdade.
 
@@ -8,7 +8,7 @@ Com ela você faz pauta, reportagem, roteiro, relatório, dossiê, newsletter e 
 
 ## Ligar no Claude
 
-1. Abra a [Pauta Pronta na loja oficial do Claude](https://claude.ai/directory/pauta-pronta).
+1. Abra a Pauta Pronta na loja oficial do Claude: [claude.ai/directory/pauta-pronta](https://claude.ai/directory/pauta-pronta)
 2. Toque em **Conectar**.
 3. Faça a primeira pergunta. O Claude pede a sua conta da Pauta, e você entra ou cria na hora, com o Google ou com o e-mail.
 

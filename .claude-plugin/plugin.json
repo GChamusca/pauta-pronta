@@ -1,8 +1,8 @@
 {
   "name": "pauta-pronta",
-  "description": "Notícias do Brasil no Claude: mais de 100 veículos, clipping, dossiê e falas, com veículo, data e link. Brazil news and media monitoring.",
-  "version": "1.0.0",
+  "description": "Inteligência editorial e notícias do Brasil no Claude: lê, analisa e cruza mais de 100 veículos e documentos públicos, com veículo, data e link. Editorial intelligence and Brazil news.",
+  "version": "1.0.1",
   "author": { "name": "REP Inteligência Artificial LTDA", "url": "https://pautapronta.com/" },
   "homepage": "https://pautapronta.com/",
-  "keywords": ["brazil", "news", "brasil", "noticias", "clipping", "media-monitoring", "journalism", "mcp"]
+  "keywords": ["editorial-intelligence", "brazil", "news", "brasil", "noticias", "clipping", "media-monitoring", "journalism", "mcp"]
 }
